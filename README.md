@@ -59,8 +59,7 @@ No API key is required.
 2. Clone this repository:
 
    ```bash
-git clone https://github.com/samahelsaidy/Live-Weather-App.git
- ```
+git clone https://github.com/samahelsaidy/Live-Weather-App.git ```
 
 3. Open the project folder.
 
