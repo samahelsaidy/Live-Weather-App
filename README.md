@@ -76,13 +76,9 @@ No API key is required.
 
 ## Screenshots
 
-### Loading State
-
-![Loading State](screenshots/loading.png)
-
-### Weather Data State
-
-![Weather Data](screenshots/weather_data.png)
+| Loading State | Weather Data State |
+|:---:|:---:|
+| ![Loading](screenshots/loading.png) | ![Weather Data](screenshots/weather_data.png) |
 
 ## Demo Video
 
