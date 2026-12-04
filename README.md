@@ -1,12 +1,12 @@
 # Live Weather App 🌤️
 
-| Student Information | Details |
-|---|---|
-| **Student Name** | Samah Ramadan Nagy |
-| **University** | Kafr El-Sheikh University |
-| **Faculty** | Faculty of Artificial Intelligence |
-| **Course** | Mobile Development |
-| **Assignment** | Section 8 – Live Weather App |
+| Student Information | Details                            |
+| ------------------- | ---------------------------------- |
+| **Student Name**    | Samah Ramadan Nagy                 |
+| **University**      | Kafr El-Sheikh University          |
+| **Faculty**         | Faculty of Artificial Intelligence |
+| **Course**          | Mobile Development                 |
+| **Assignment**      | Section 8 – Live Weather App       |
 
 ## Project Overview
 
@@ -55,13 +55,15 @@ No API key is required.
 ## Setup
 
 1. Install [Flutter](https://docs.flutter.dev/get-started/install).
+
 2. Clone this repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
-   ```
+git clone https://github.com/samahelsaidy/Live-Weather-App.git
+ ```
 
 3. Open the project folder.
+
 4. Install dependencies:
 
    ```bash
@@ -76,10 +78,7 @@ No API key is required.
 
 ## Screenshots
 
-<p align="center">
-  <img src="screenshots/loading.png" width="220" alt="Loading State">
-  <img src="screenshots/weather_data.png" width="220" alt="Weather Data State">
-</p>
+\<p align="center">   \<img src="screenshots/loading.png" width="220" alt="Loading State">   \<img src="screenshots/weather_data.png" width="220" alt="Weather Data State"> \</p>
 
 ## Demo Video
 
