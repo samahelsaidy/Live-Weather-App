@@ -84,6 +84,10 @@ No API key is required.
 
 ![Weather Data](screenshots/weather_data.png)
 
+## Demo Video
+
+[Watch the Live Weather App Demo](https://drive.google.com/file/d/1qVo4mlKQGTMzdSjtoQyCC1Szjgj72nSq/view?usp=sharing)
+
 ## State Management
 
 Riverpod manages the selected city and weather data. When the user selects a different city, the weather provider automatically fetches updated weather information.
