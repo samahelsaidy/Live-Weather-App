@@ -78,7 +78,10 @@ No API key is required.
 
 ## Screenshots
 
-\<p align="center">   \<img src="screenshots/loading.png" width="220" alt="Loading State">   \<img src="screenshots/weather_data.png" width="220" alt="Weather Data State"> \</p>
+<p align="center">
+  <img src="screenshots/loading.png" width="220" alt="Loading State">
+  <img src="screenshots/weather_data.png" width="220" alt="Weather Data State">
+</p>
 
 ## Demo Video
 
