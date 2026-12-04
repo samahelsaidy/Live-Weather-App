@@ -1,29 +1,28 @@
 # Live Weather App 🌤️
 
-**Student Name:** Samah Ramadan Nagy
-**University:** Kafr El-Sheikh University
-**Faculty:** Faculty of Artificial Intelligence
-**Course:** Mobile Development
-**Assignment:** Section 8 – Live Weather App
-**Academic Year:** 2026–2027
-
----
+| Student Information | Details |
+|---|---|
+| **Student Name** | Samah Ramadan Nagy |
+| **University** | Kafr El-Sheikh University |
+| **Faculty** | Faculty of Artificial Intelligence |
+| **Course** | Mobile Development |
+| **Assignment** | Section 8 – Live Weather App |
 
 ## Project Overview
 
-A Flutter mobile application that displays real-time weather information for five cities using the free [Open-Meteo API](https://open-meteo.com/).
+A Flutter mobile application that displays real-time weather information for five cities using the free [Open-Meteo API](https://open-meteo.com/) (no API key required).
 
-The application uses **Riverpod** for state management and **Dio** for handling HTTP requests.
+The application uses **Riverpod** for state management and **Dio** for HTTP requests.
 
 ## Features
 
 - Fetch real temperature and wind speed from Open-Meteo.
 - Choose between five cities: Cairo, Amman, Riyadh, Dubai, and London.
-- Automatically fetch updated weather data when the selected city changes.
+- Automatically reload weather data when the selected city changes.
 - Display loading, data, and error states.
-- Show a friendly error message with a "Try Again" button.
-- Refresh weather data using the refresh button.
-- Display weather icons based on temperature (hot, mild, and cold).
+- Friendly error message with a "Try Again" button.
+- Refresh button to reload weather data.
+- Weather icons based on temperature (hot, mild, and cold).
 
 ## Packages
 
@@ -53,9 +52,34 @@ This project uses the free [Open-Meteo Forecast API](https://api.open-meteo.com/
 
 No API key is required.
 
+## Setup
+
+1. Install [Flutter](https://docs.flutter.dev/get-started/install).
+2. Clone this repository:
+
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
+
+3. Open the project folder.
+4. Install dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+5. Run the application:
+
+   ```bash
+   flutter run
+   ```
+
 ## Screenshots
 
-\<table>   \<tr>     \<th align="center">Loading State\</th>     \<th align="center">Weather Data State\</th>   \</tr>   \<tr>     \<td align="center">       \<img src="screenshots/loading.png" width="280" alt="Loading State"/>     \</td>     \<td align="center">       \<img src="screenshots/weather_data.png" width="280" alt="Weather Data State"/>     \</td>   \</tr> \</table>
+<p align="center">
+  <img src="screenshots/loading.png" width="220" alt="Loading State">
+  <img src="screenshots/weather_data.png" width="220" alt="Weather Data State">
+</p>
 
 ## Demo Video
 
@@ -63,6 +87,4 @@ No API key is required.
 
 ## State Management
 
-Riverpod manages the selected city and weather data.
-
-When the user selects a different city, the weather provider automatically fetches updated weather information. The application also handles loading and error states using Riverpod's `AsyncValue`.
+Riverpod manages the selected city and weather data. When the user selects a different city, the weather provider automatically fetches updated weather information.
